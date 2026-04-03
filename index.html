@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蔚藍灣畔七座43樓C室 - 風水堪輿報告</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-stone-100 text-stone-800 font-sans">
+
+    <!-- Header -->
+    <header class="relative bg-stone-900 p-6 md:p-10 shadow-xl overflow-hidden min-h-[220px] flex items-center">
+        <!-- 背景圖片：由於部署在 GitHub，建議使用外部穩定的高畫質連結 -->
+        <div 
+            class="absolute inset-0 bg-cover bg-center bg-no-repeat transition-all duration-700"
+            style="background-image: url('115043_e57c66f8-f801-41a0-8142-5da3b74b0889.jpg'); background-color: #1c1917;"
+        ></div>
+        
+        <div class="absolute inset-0 bg-stone-900/50 backdrop-blur-[3px]"></div>
+
+        <div class="relative z-10 w-full max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-4 md:gap-6">
+                <i data-lucide="palmtree" class="w-12 h-12 md:w-14 md:h-14 text-emerald-400 drop-shadow-[0_2px_10px_rgba(0,0,0,0.6)]"></i>
+                
+                <div>
+                    <h1 class="text-2xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 via-amber-400 to-yellow-600 tracking-wide mb-1 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+                        蔚藍灣畔七座 43樓C室
+                    </h1>
+                    <p class="text-stone-100 md:text-lg flex items-center gap-2 drop-shadow-md font-medium mt-1">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-amber-400"></i> 住宅風水與五行八字命理全面堪輿報告
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center bg-slate-900/60 backdrop-blur-md p-4 md:p-5 rounded-2xl border border-blue-500/30 shadow-xl min-w-[140px]">
+                <p class="text-sm text-blue-200 mb-1 font-medium">人宅契合度</p>
+                <div class="text-4xl md:text-5xl font-black text-amber-400 flex items-baseline justify-center drop-shadow-md">
+                    88<span class="text-xl text-stone-400 ml-1">/100</span>
+                </div>
+                <div class="mt-2">
+                    <span class="text-xs text-green-300 font-bold bg-green-900/60 border border-green-500/30 px-3 py-1 rounded-full inline-block backdrop-blur-sm shadow-inner">上吉格局</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-stone-200 sticky top-0 z-20 shadow-sm overflow-x-auto no-scrollbar">
+        <div class="max-w-5xl mx-auto flex px-4" id="tab-container">
+            <button onclick="switchTab('overview')" data-target="overview" class="tab-btn flex items-center gap-2 px-6 py-4 font-medium transition-colors whitespace-nowrap text-amber-600 border-b-2 border-amber-500 bg-amber-50/50">
+                <i data-lucide="home" class="w-5 h-5"></i> 住宅格局
+            </button>
+            <button onclick="switchTab('bazi')" data-target="bazi" class="tab-btn flex items-center gap-2 px-6 py-4 font-medium transition-colors whitespace-nowrap text-stone-500 hover:text-stone-800 hover:bg-stone-50">
+                <i data-lucide="user" class="w-5 h-5"></i> 戶主八字
+            </button>
+            <button onclick="switchTab('layout')" data-target="layout" class="tab-btn flex items-center gap-2 px-6 py-4 font-medium transition-colors whitespace-nowrap text-stone-500 hover:text-stone-800 hover:bg-stone-50">
+                <i data-lucide="map" class="w-5 h-5"></i> 九運佈局
+            </button>
+            <button onclick="switchTab('stars2026')" data-target="stars2026" class="tab-btn flex items-center gap-2 px-6 py-4 font-medium transition-colors whitespace-nowrap text-stone-500 hover:text-stone-800 hover:bg-stone-50">
+                <i data-lucide="shield-alert" class="w-5 h-5"></i> 流年化煞
+            </button>
+            <button onclick="switchTab('dates')" data-target="dates" class="tab-btn flex items-center gap-2 px-6 py-4 font-medium transition-colors whitespace-nowrap text-stone-500 hover:text-stone-800 hover:bg-stone-50">
+                <i data-lucide="calendar" class="w-5 h-5"></i> 入宅吉日
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto p-4 md:p-6 pb-24">
+        
+        <!-- Pane 1 -->
+        <div id="pane-overview" class="tab-pane block animate-fade-in space-y-6">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200">
+                <h2 class="text-xl font-bold text-stone-800 mb-4 flex items-center gap-2">
+                    <i data-lucide="home" class="text-amber-600"></i> 整體格局與外局氣場
+                </h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-4">
+                        <div class="bg-green-50 p-4 rounded-xl border border-green-100 h-full">
+                            <h3 class="font-bold text-green-800 flex items-center gap-2 mb-2">
+                                <i data-lucide="check-circle-2" class="w-5 h-5"></i> 絕佳優勢 (吉象)
+                            </h3>
+                            <ul class="space-y-2 text-stone-700 text-sm">
+                                <li><strong class="text-stone-900">43樓極高層：</strong> 脫離低層聲煞與穢氣，納氣極為清純。</li>
+                                <li><strong class="text-stone-900">東南向露台：</strong> 迎納清晨朝陽，對長者陽氣補充與身心健康極佳。</li>
+                                <li><strong class="text-stone-900">明廳暗房：</strong> 客飯廳連貫直通露台，形成極佳的採光與納氣通道。</li>
+                                <li><strong class="text-stone-900">房間方正：</strong> 主次臥房皆格局方正，無缺角，利於氣場平穩。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-red-50 p-4 rounded-xl border border-red-100 h-full">
+                            <h3 class="font-bold text-red-800 flex items-center gap-2 mb-2">
+                                <i data-lucide="alert-triangle" class="w-5 h-5"></i> 潛在危機 (凶象)
+                            </h3>
+                            <ul class="space-y-2 text-stone-700 text-sm">
+                                <li><strong class="text-stone-900 text-red-700">火燒天門 (極度關鍵)：</strong> 廚房位於西北方(乾卦屬金)，火克金，對男戶主頭部與肺部構成威脅，必須嚴格化解。</li>
+                                <li><strong class="text-stone-900">穿堂煞隱患：</strong> 大門向西，氣流易順客飯廳直瀉出東南陽台，導致氣不聚則財不留。</li>
+                                <li><strong class="text-stone-900">高層風急：</strong> 日常開窗需控制對流幅度，避免形成穿堂風(蕩氣)。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200">
+                <h2 class="text-xl font-bold text-stone-800 mb-4">契合度評分理據 (88分)</h2>
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center p-3 hover:bg-stone-50 rounded-lg border border-stone-100">
+                        <div>
+                            <span class="font-bold text-stone-800">納氣與景觀</span>
+                            <p class="text-sm text-stone-500">43樓東南向露台納純陽生氣與九紫旺氣，無明顯外局煞氣</p>
+                        </div>
+                        <span class="font-bold text-green-600">+20</span>
+                    </div>
+                    <div class="flex justify-between items-center p-3 hover:bg-stone-50 rounded-lg border border-stone-100">
+                        <div>
+                            <span class="font-bold text-stone-800">男戶主與主人房</span>
+                            <p class="text-sm text-stone-500">男主喜土，主人房居東北(艮土)，土能生金，助穩肺部</p>
+                        </div>
+                        <span class="font-bold text-green-600">+25</span>
+                    </div>
+                    <div class="flex justify-between items-center p-3 hover:bg-stone-50 rounded-lg border border-stone-100">
+                        <div>
+                            <span class="font-bold text-stone-800">女戶主與次卧房</span>
+                            <p class="text-sm text-stone-500">女主喜木，次卧房居正東(震木)，直接滋養受損之寅木(肝膽)</p>
+                        </div>
+                        <span class="font-bold text-green-600">+25</span>
+                    </div>
+                    <div class="flex justify-between items-center p-3 hover:bg-stone-50 rounded-lg border border-stone-100">
+                        <div>
+                            <span class="font-bold text-stone-800">分房佈局靈活性</span>
+                            <p class="text-sm text-stone-500">徹底解決了兩人五行喜忌完全相反的難題</p>
+                        </div>
+                        <span class="font-bold text-green-600">+15</span>
+                    </div>
+                    <div class="flex justify-between items-center p-3 hover:bg-stone-50 rounded-lg border border-stone-100">
+                        <div>
+                            <span class="font-bold text-stone-800">退氣與財運轉換</span>
+                            <p class="text-sm text-stone-500">原局為八運樓轉入九運，原八白財星退氣，需重新佈局催旺</p>
+                        </div>
+                        <span class="font-bold text-red-600">-7</span>
+                    </div>
+                    <div class="flex justify-between items-center p-3 hover:bg-stone-50 rounded-lg border border-stone-100">
+                        <div>
+                            <span class="font-bold text-stone-800">火燒天門隱患</span>
+                            <p class="text-sm text-stone-500">廚房位於西北，對男戶主健康構成先天威脅，需重土化解</p>
+                        </div>
+                        <span class="font-bold text-red-600">-10</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pane 2 -->
+        <div id="pane-bazi" class="tab-pane hidden animate-fade-in space-y-6">
+            <div class="bg-amber-50 p-4 rounded-xl border border-amber-200 flex items-start gap-3">
+                <i data-lucide="info" class="text-amber-600 mt-1 flex-shrink-0"></i>
+                <p class="text-sm text-amber-800">
+                    <strong>核心策略：</strong> 兩位戶主同為「庚金」命，但一弱一旺，五行喜忌完全對立。決定<strong>「男睡主人房、女睡次臥房」</strong>堪稱神來之筆，完美解決了風水佈局上的世紀難題。
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-t-stone-500 border-l border-r border-b border-stone-200">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h2 class="text-xl font-bold text-stone-800 flex items-center gap-2">
+                                <i data-lucide="user" class="text-stone-500"></i> 男戶主八字解析
+                            </h2>
+                            <p class="text-sm text-stone-500 mt-1">1952年4月4日 (壬辰年) / 庚金命</p>
+                        </div>
+                        <span class="bg-stone-100 text-stone-600 text-xs font-bold px-3 py-1 rounded-full">身偏弱</span>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-bold text-stone-700 text-sm mb-1">五行喜忌</h3>
+                            <div class="flex flex-wrap gap-2 mb-2">
+                                <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs font-bold border border-yellow-200">喜土 (首要)</span>
+                                <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-xs font-bold border border-gray-200">喜金 (次要)</span>
+                                <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs font-bold border border-red-200">忌木 / 忌水 / 忌火</span>
+                            </div>
+                            <p class="text-sm text-stone-600">日主庚金生於卯月，水木偏旺耗損本氣。急需「土」生扶金氣，為保命之根本。</p>
+                        </div>
+
+                        <div class="bg-stone-50 p-4 rounded-xl border border-stone-100">
+                            <h3 class="font-bold text-red-700 text-sm flex items-center gap-1 mb-2">
+                                <i data-lucide="heart-pulse" class="w-4 h-4"></i> 健康預警 (中醫對應)
+                            </h3>
+                            <ul class="text-sm text-stone-700 space-y-1 list-disc pl-4">
+                                <li><strong>肺氣虛弱：</strong> 防範呼吸系統功能退化、支氣管炎、氣喘及大腸問題。</li>
+                                <li><strong>肝氣鬱結：</strong> 木氣過旺易導致肝火偏盛、血壓波動。</li>
+                                <li><strong class="text-amber-700">風水對應：</strong> 忌西北廚房(火燒天門)，需重土化火生金。最宜居東北主人房(土旺)。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border-t-4 border-t-blue-500 border-l border-r border-b border-stone-200">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h2 class="text-xl font-bold text-stone-800 flex items-center gap-2">
+                                <i data-lucide="user" class="text-blue-500"></i> 女戶主八字解析
+                            </h2>
+                            <p class="text-sm text-stone-500 mt-1">1957年9月15日 (丁酉年) / 庚金命</p>
+                        </div>
+                        <span class="bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full">身極旺</span>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-bold text-stone-700 text-sm mb-1">五行喜忌</h3>
+                            <div class="flex flex-wrap gap-2 mb-2">
+                                <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs font-bold border border-blue-200">喜水 (首要)</span>
+                                <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs font-bold border border-green-200">喜木 (次要)</span>
+                                <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs font-bold border border-yellow-200">忌土 / 忌金</span>
+                            </div>
+                            <p class="text-sm text-stone-600">日主庚金生於酉月，金氣極度剛猛。不可硬克，必須以「水」洗金泄秀，以「木」耗旺氣。</p>
+                        </div>
+
+                        <div class="bg-stone-50 p-4 rounded-xl border border-stone-100">
+                            <h3 class="font-bold text-red-700 text-sm flex items-center gap-1 mb-2">
+                                <i data-lucide="heart-pulse" class="w-4 h-4"></i> 健康預警 (中醫對應)
+                            </h3>
+                            <ul class="text-sm text-stone-700 space-y-1 list-disc pl-4">
+                                <li><strong>筋骨肝膽：</strong> 金旺克木(寅木受損)，警惕關節炎、骨質疏鬆、神經痛或肝膽排毒。</li>
+                                <li><strong>燥熱心血管：</strong> 金旺無水生燥，易皮膚乾燥、咽喉乾痛或氣血不暢。</li>
+                                <li><strong class="text-amber-700">風水對應：</strong> 必須大量引入水木氣場，滋養寅木。最宜居正東次臥房(木旺)。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pane 3 -->
+        <div id="pane-layout" class="tab-pane hidden animate-fade-in space-y-6">
+            <div class="bg-stone-800 text-stone-100 p-6 rounded-2xl shadow-md">
+                <h2 class="text-xl font-bold mb-4 flex items-center gap-2">
+                    <i data-lucide="map" class="text-amber-400"></i> 九運平面佈局圖 (常態化煞與催旺)
+                </h2>
+                <div class="grid grid-cols-3 gap-2 font-mono text-center mb-4">
+                    <div class="bg-stone-700 p-3 rounded flex flex-col items-center justify-center">
+                        <span class="text-stone-400 text-xs mb-1">西北 (乾金)</span>
+                        <span class="font-bold text-red-400">🍳 廚房</span>
+                        <span class="text-xs mt-1">火燒天門</span>
+                    </div>
+                    <div class="bg-stone-700 p-3 rounded flex flex-col items-center justify-center">
+                        <span class="text-stone-400 text-xs mb-1">北 (坎水)</span>
+                        <span class="font-bold text-blue-300">🪞 浴室</span>
+                        <span class="text-xs mt-1">水氣重地</span>
+                    </div>
+                    <div class="bg-stone-700 p-3 rounded flex flex-col items-center justify-center border-2 border-amber-500/50">
+                        <span class="text-stone-400 text-xs mb-1">東北 (艮土)</span>
+                        <span class="font-bold text-amber-400">🛏️ 主臥房</span>
+                        <span class="text-xs mt-1">男主 / 土金</span>
+                    </div>
+                    
+                    <div class="bg-stone-700 p-3 rounded flex flex-col items-center justify-center">
+                        <span class="text-stone-400 text-xs mb-1">西 (兌金)</span>
+                        <span class="font-bold text-stone-100">🚪 大門</span>
+                        <span class="text-xs mt-1">化過堂風</span>
+                    </div>
+                    <div class="bg-stone-700 p-3 rounded flex flex-col items-center justify-center">
+                        <span class="text-stone-400 text-xs mb-1">中宮</span>
+                        <span class="font-bold text-stone-100">🛋️ 客飯廳</span>
+                        <span class="text-xs mt-1">聚氣明堂</span>
+                    </div>
+                    <div class="bg-stone-700 p-3 rounded flex flex-col items-center justify-center border-2 border-green-500/50">
+                        <span class="text-stone-400 text-xs mb-1">東 (震木)</span>
+                        <span class="font-bold text-green-400">🛏️ 次臥房</span>
+                        <span class="text-xs mt-1">女主 / 水木</span>
+                    </div>
+
+                    <div class="col-span-3 bg-stone-700 p-3 rounded flex flex-col items-center justify-center mt-2 border-2 border-purple-500/50">
+                        <span class="text-stone-400 text-xs mb-1">南 / 東南 (離火 / 巽木)</span>
+                        <span class="font-bold text-purple-400">🔮 露台及客廳大窗</span>
+                        <span class="text-xs mt-1">九運大財位 / 納氣口</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="p-5 rounded-xl border-2 border-red-200 bg-red-50">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-bold text-lg text-stone-800">🍳 廚房 (西北方)</h3>
+                        <span class="text-xs font-bold px-2 py-1 rounded bg-white shadow-sm text-stone-600">男主化煞</span>
+                    </div>
+                    <p class="text-sm text-stone-600 mb-3">化解「火燒天門」，以「土」通關，形成火生土、土生金。</p>
+                    <ul class="space-y-1">
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>地磚/牆磚採用米黃色、大地色或陶土地磚</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700 font-bold text-red-600"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>絕忌大紅色、橙色或純白櫥櫃</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>西北角擺放大型棕色陶瓷罐(內放八粒黃玉)吸收燥火</li>
+                    </ul>
+                </div>
+
+                <div class="p-5 rounded-xl border-2 border-yellow-200 bg-yellow-50">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-bold text-lg text-stone-800">🛏️ 主臥房 (東北方)</h3>
+                        <span class="text-xs font-bold px-2 py-1 rounded bg-white shadow-sm text-stone-600">男主專用</span>
+                    </div>
+                    <p class="text-sm text-stone-600 mb-3">固本培元，強肺健脾。完美契合男主喜土金。</p>
+                    <ul class="space-y-1">
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>牆面象牙白/淺駝色，床品大地色系/金色</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>床頭必須緊靠實牆(背有靠山)</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>床頭櫃擺放「白玉葫蘆」守護呼吸道</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>懸掛圓形金屬銅鐘，滴答聲激活金氣</li>
+                    </ul>
+                </div>
+
+                <div class="p-5 rounded-xl border-2 border-green-200 bg-green-50">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-bold text-lg text-stone-800">🛏️ 次臥房 (東方)</h3>
+                        <span class="text-xs font-bold px-2 py-1 rounded bg-white shadow-sm text-stone-600">女主專用</span>
+                    </div>
+                    <p class="text-sm text-stone-600 mb-3">泄剛柔金，舒筋活絡。東方木氣滋養女主肝膽。</p>
+                    <ul class="space-y-1">
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>牆面粉藍/湖水綠，床品海藍/青綠/淺紫</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>嚴禁黃色/咖啡色或純白/金色，傢俱全用實木</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>東南角或窗台擺放水種闊葉植物(忌仙人掌)</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>床頭擺放黑曜石球或藍瑪瑙洞(水洗剛金)</li>
+                    </ul>
+                </div>
+
+                <div class="p-5 rounded-xl border-2 border-purple-200 bg-purple-50">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-bold text-lg text-stone-800">🛋️ 客廳與露台 (南/東南)</h3>
+                        <span class="text-xs font-bold px-2 py-1 rounded bg-white shadow-sm text-stone-600">全家催財</span>
+                    </div>
+                    <p class="text-sm text-stone-600 mb-3">九紫星屬火，主宰未來二十年財富與喜慶。</p>
+                    <ul class="space-y-1">
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>燈飾採用暖白光與黃光交替(明廳暗房)</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>東南財位擺放紫水晶洞或一對琉璃貔貅(頭朝外)</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>大門與飯廳間設木格柵屏風或大型闊葉盆栽化解穿堂風</li>
+                        <li class="text-sm flex items-start gap-2 text-stone-700"><i data-lucide="arrow-right" class="w-4 h-4 text-stone-400 mt-0.5 flex-shrink-0"></i>大門內側地墊下壓放六帝古錢鎮宅</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pane 4 -->
+        <div id="pane-stars2026" class="tab-pane hidden animate-fade-in space-y-6">
+            <div class="bg-red-50 border-l-4 border-red-600 p-4 rounded-r-xl shadow-sm">
+                <h2 class="text-lg font-bold text-red-800 flex items-center gap-2 mb-2">
+                    <i data-lucide="shield-alert"></i> 2026 丙午馬年 (火旺之年) 高危預警
+                </h2>
+                <p class="text-sm text-red-700">
+                    流年飛星軌跡對人體健康影響最直接猛烈。2026年赤馬紅羊，火氣極度旺盛，必須於入伙時同步佈局化解。
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="space-y-4">
+                    <h3 class="font-bold text-stone-800 text-lg border-b border-stone-200 pb-2">⚠️ 極度危險煞位化解</h3>
+                    
+                    <div class="bg-white p-5 rounded-xl border border-stone-200 shadow-sm relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-1 h-full bg-stone-800"></div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-bold text-stone-800">西北方 (廚房)</h4>
+                            <span class="bg-stone-800 text-white text-xs font-bold px-2 py-1 rounded">二黑病符星</span>
+                        </div>
+                        <p class="text-sm text-stone-600 mb-3">二黑屬土，遇廚房之火則生旺病符之氣，對男戶主呼吸系統構成嚴峻威脅。</p>
+                        <ul class="text-sm space-y-2 text-stone-700 font-medium">
+                            <li class="flex items-center gap-2">
+                                <div class="w-2 h-2 rounded-full bg-stone-800"></div>懸掛一串正品「六帝銅錢」
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <div class="w-2 h-2 rounded-full bg-amber-500"></div>放置一個開口「純銅葫蘆」(吸病氣不外泄)
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-xl border border-stone-200 shadow-sm relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-1 h-full bg-red-600"></div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-bold text-stone-800">正南方 (客廳窗戶)</h4>
+                            <span class="bg-red-600 text-white text-xs font-bold px-2 py-1 rounded">五黃大煞星</span>
+                        </div>
+                        <p class="text-sm text-stone-600 mb-3">主大病血光。南方為主要納氣口，煞氣極易隨風入屋。</p>
+                        <ul class="text-sm space-y-2 text-stone-700 font-medium">
+                            <li class="flex items-center gap-2">
+                                <div class="w-2 h-2 rounded-full bg-blue-400"></div>放置一瓶「安忍水」(粗鹽+水+六銅錢一銀幣)鎮壓
+                            </li>
+                            <li class="flex items-center gap-2 text-red-600">
+                                <div class="w-2 h-2 rounded-full bg-red-600"></div>嚴禁任何鑽牆、釘釘等動土行為
+                            </li>
+                            <li class="flex items-center gap-2 text-red-600">
+                                <div class="w-2 h-2 rounded-full bg-red-600"></div>絕對不可放置大紅地毯或鮮豔紅色裝飾品
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h3 class="font-bold text-stone-800 text-lg border-b border-stone-200 pb-2">🌟 借力打力吉位催旺</h3>
+                    
+                    <div class="bg-white p-5 rounded-xl border border-stone-200 shadow-sm relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-1 h-full bg-purple-500"></div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-bold text-stone-800">東南方 (露台納氣口)</h4>
+                            <span class="bg-purple-100 text-purple-800 text-xs font-bold px-2 py-1 rounded">九紫喜神星</span>
+                        </div>
+                        <p class="text-sm text-stone-600 mb-3">完美巧合！九紫落入主要納氣口，增進感情、心情愉悅。</p>
+                        <ul class="text-sm space-y-2 text-stone-700 font-medium">
+                            <li class="flex items-center gap-2">
+                                <div class="w-2 h-2 rounded-full bg-green-500"></div>每天開窗通風，保證「通風散氣，溫暖明亮」
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <div class="w-2 h-2 rounded-full bg-purple-500"></div>擺放「吉獅獻瑞」琉璃擺件或紅色鮮花(無刺)
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-xl border border-stone-200 shadow-sm relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-1 h-full bg-amber-500"></div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-bold text-stone-800">正東方 (次臥房)</h4>
+                            <span class="bg-amber-100 text-amber-800 text-xs font-bold px-2 py-1 rounded">八白正財星</span>
+                        </div>
+                        <p class="text-sm text-stone-600 mb-3">主正財、穩定收入與田宅，鞏固戶主退休財富。</p>
+                        <ul class="text-sm space-y-2 text-stone-700 font-medium">
+                            <li class="flex items-center gap-2">
+                                <div class="w-2 h-2 rounded-full bg-yellow-500"></div>擺放八粒「黃玉元寶」
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <div class="w-2 h-2 rounded-full bg-stone-300"></div>或精緻的「白瓷聚寶盆」(土生金再生水，不傷女主)
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pane 5 -->
+        <div id="pane-dates" class="tab-pane hidden animate-fade-in space-y-6">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200 text-center">
+                <i data-lucide="calendar" class="w-12 h-12 text-amber-500 mx-auto mb-4"></i>
+                <h2 class="text-2xl font-bold text-stone-800 mb-2">入宅吉日嚴選</h2>
+                <p class="text-stone-600 max-w-2xl mx-auto">
+                    預計裝修兩個月後入伙。已為男戶主(龍/74歲)及女戶主(雞/69歲)嚴格剔除歲破、月破及相沖之日 (如8月16日沖龍、8月21日沖雞均堅決不用)。
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-gradient-to-br from-amber-50 to-amber-100 p-6 rounded-2xl border-2 border-amber-300 shadow-md relative overflow-hidden">
+                    <div class="absolute -right-4 -top-4 w-20 h-20 bg-amber-400 rounded-full opacity-20"></div>
+                    <div class="flex justify-between items-start mb-4 relative z-10">
+                        <div>
+                            <span class="bg-amber-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">首選大吉</span>
+                            <h3 class="text-2xl font-black text-stone-800 mt-2">8月22日</h3>
+                            <p class="text-amber-800 font-medium">2026年 / 農曆七月十一 / 星期六</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3 relative z-10">
+                        <p class="text-sm text-stone-700"><strong>沖煞：</strong> 屬狗 (安全可用)</p>
+                        <div class="bg-white/60 p-3 rounded-lg">
+                            <p class="text-sm font-bold text-stone-800">🕒 巳時 (09:00 - 11:00) - 光明吉時</p>
+                            <p class="text-xs text-stone-600 mt-1">男主持滿白米與利是的米缸先入，女主持新碗筷水煲跟隨。寓意豐衣足食。</p>
+                        </div>
+                        <div class="bg-white/60 p-3 rounded-lg">
+                            <p class="text-sm font-bold text-stone-800">🕒 申時 (15:00 - 17:00) - 生金吉時</p>
+                            <p class="text-xs text-stone-600 mt-1">對男戶主極為有利。進行安床儀式，並在廚房開火煲水，象徵風生水起。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <span class="bg-stone-200 text-stone-600 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">次選吉日</span>
+                            <h3 class="text-2xl font-black text-stone-800 mt-2">8月23日</h3>
+                            <p class="text-stone-500 font-medium">2026年 / 農曆七月十二 / 星期日</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-sm text-stone-700"><strong>沖煞：</strong> 屬豬 (安全可用)</p>
+                        <div class="bg-stone-50 border border-stone-100 p-3 rounded-lg">
+                            <p class="text-sm font-bold text-stone-800">🕒 辰時 (07:00 - 09:00)</p>
+                            <p class="text-xs text-stone-600 mt-1">辰土生金，男主本命地支吉時。適合拜四角或搬入貴重物品至主臥房。</p>
+                        </div>
+                        <div class="bg-stone-50 border border-stone-100 p-3 rounded-lg">
+                            <p class="text-sm font-bold text-stone-800">🕒 巳時 (09:00 - 11:00)</p>
+                            <p class="text-xs text-stone-600 mt-1">陽氣鼎盛，適合正式入宅開爐。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        // 初始化 Lucide 圖標
+        lucide.createIcons();
+
+        // 分頁切換邏輯
+        function switchTab(tabId) {
+            const panes = document.querySelectorAll('.tab-pane');
+            panes.forEach(pane => {
+                pane.classList.remove('block');
+                pane.classList.add('hidden');
+            });
+
+            const targetPane = document.getElementById('pane-' + tabId);
+            if(targetPane) {
+                targetPane.classList.remove('hidden');
+                targetPane.classList.add('block');
+            }
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.className = 'tab-btn flex items-center gap-2 px-6 py-4 font-medium transition-colors whitespace-nowrap text-stone-500 hover:text-stone-800 hover:bg-stone-50';
+                if(btn.dataset.target === tabId) {
+                    btn.className = 'tab-btn flex items-center gap-2 px-6 py-4 font-medium transition-colors whitespace-nowrap text-amber-600 border-b-2 border-amber-500 bg-amber-50/50';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
